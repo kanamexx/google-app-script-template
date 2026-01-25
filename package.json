@@ -1,0 +1,7 @@
+{
+  "name": "uz-travel-gas",
+  "devDependencies": {
+    "@types/google-apps-script": "^1.0.100",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "google-apps-script-devcontainer",
+  "build": { "dockerfile": "Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "google-apps-script.google-apps-script-projects",
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+      ]
+    }
+  },
+  "remoteUser": "node"
+}
