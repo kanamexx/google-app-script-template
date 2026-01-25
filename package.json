@@ -1,6 +1,13 @@
 {
-  "name": "uz-travel-gas",
+  "name": "google-app-script-template",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "watch": "clasp push --watch"
+  },
   "devDependencies": {
+    "@google/clasp": "^2.4.2",
     "@types/google-apps-script": "^1.0.100",
     "typescript": "^5.0.0"
   }
