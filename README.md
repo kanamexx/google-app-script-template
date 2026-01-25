@@ -1,25 +1,27 @@
 # google-app-script-template
 
-clasp login
+A template project for Google Apps Script. Develop using TypeScript and manage scripts locally with clasp.
 
-clasp clone <<YOUR SCRIPT_ID>>
+`clasp login` - Log in with your Google account.
 
+`clasp clone <<YOUR SCRIPT_ID>>` - Clone an existing Google Apps Script project. Replace <<YOUR SCRIPT_ID>> with the actual script ID.
 
-clasp status
+`clasp status` - Check the project status.
 
+`clasp push` - Push local changes to Google Apps Script.
 
+`clasp pull` - Pull changes from Google Apps Script to local.
 
+# google-app-script-template
 
-## 
+Google Apps Script のテンプレートプロジェクトです。TypeScript を使用して開発し、clasp を利用してローカル環境でスクリプトを管理できます。
 
-# 1. 一旦、rootDirをカレントに設定し直す
-clasp clone rootDir .
+`clasp login` - Google アカウントでログインします。
 
-# 2. statusを確認（ここで src/main.ts が見えるはず）
-clasp status
+`clasp clone <<YOUR SCRIPT_ID>>` - 既存の Google Apps Script プロジェクトをクローンします。<<YOUR SCRIPT_ID>> を実際のスクリプト ID に置き換えてください。
 
-# 3. 再び rootDir を src に戻す
-clasp clone rootDir src
+`clasp status` - プロジェクトのステータスを確認します。
 
-# 4. 再度 status を確認
-clasp status
+`clasp push` - ローカルの変更を Google Apps Script にプッシュします。
+
+`clasp pull` - Google Apps Script からの変更をローカルにプルします。
