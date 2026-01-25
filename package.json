@@ -2,7 +2,7 @@
   "name": "google-app-script-template",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "push": "clasp push",
+    "push": "clasp push --force",
     "pull": "clasp pull",
     "watch": "clasp push --watch"
   },
