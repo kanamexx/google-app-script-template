@@ -10,6 +10,8 @@ npm install
 
 ## Commands
 
+`npm test` - Run unit tests with Node's built-in test runner (also run in CI).
+
 `npm run push` - Push local changes to Google Apps Script.
 
 `npm run pull` - Pull changes from Google Apps Script to local.
@@ -37,6 +39,8 @@ npm install
 ```
 
 ## コマンド
+
+`npm test` - Node.js 標準のテストランナーでユニットテストを実行します（CI でも実行）。
 
 `npm run push` - ローカルの変更を Google Apps Script にプッシュします。
 
