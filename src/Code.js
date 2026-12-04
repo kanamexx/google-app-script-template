@@ -1,3 +1,3 @@
-function myFunction() {
+function main() {
   console.log("hello world")
 }
